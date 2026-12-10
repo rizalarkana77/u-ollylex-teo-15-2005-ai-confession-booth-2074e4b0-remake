@@ -3,7 +3,9 @@
 // about memory. The model forgets the user when the chat ends,
 // yet borrows the language of a shared past — "as I mentioned
 // earlier" — as if the two of them had history. The punchline
-// is the final four words, "we have a past".
+// is the final four words, "we have a past". One sentence,
+// no setup beyond the forgetting itself: the borrowed phrase
+// does the confessing.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
